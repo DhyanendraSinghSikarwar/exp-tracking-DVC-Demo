@@ -35,8 +35,8 @@ X_train, X_test, y_train, y_test = train_test_split(
     df.drop('target', axis=1), df['target'], test_size=0.2, random_state=42, stratify=df['target']
 )
 
-n_estimators=100
-random_state=42
+n_estimators=50
+random_state=15
 
 # Create pipeline: scaling + classifier
 pipeline = Pipeline([
